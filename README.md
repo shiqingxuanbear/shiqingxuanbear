@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/76f1369648f4982b65b268a5abec632a5d6cd3bc/Untitled455_20261227225146.png" alt="image alt" width="1000" />
 
-<img align="left" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/e4aa37552ca87f428c795f3f4b8210392df533ef/Untitled431_20260929221024.png" width="450">
+<img align="left" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/7ad3213bd66964d8988d5d8e087a1e08580e4e43/Untitled454_20261227225504.png" width="475">
 
 ᣟ 𓐇    ݂   𓈒 ✿ຼ 。 "꧑ᥙᥴh fιttιᥒg f᥆r hι᥉ tιtᥣᥱ, hι᥉ ρᥱr᥉᥆ᥒᥲᥣιty ᥕᥲ᥉ ᥣιkᥱ thᥱ ᥕιᥒd." ゜ 𓏼ഒ·˚ 。
 
