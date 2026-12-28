@@ -3,7 +3,7 @@
 
 <img align="left" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/7ad3213bd66964d8988d5d8e087a1e08580e4e43/Untitled454_20261227225504.png" width="420">
 
-ᣟ 𓐇    ݂   𓈒 ✿ຼ 。 "꧑ᥙᥴh fιttιᥒg f᥆r hι᥉ tιtᥣᥱ, hι᥉ ρᥱr᥉᥆ᥒᥲᥣιty ᥕᥲ᥉ ᥣιkᥱ thᥱ ᥕιᥒd." ゜ 𓏼ഒ·˚ 。
+ᣟ （✿◞◟๑𓐆゜ 。 "꧑ᥙᥴh fιttιᥒg f᥆r hι᥉ tιtᥣᥱ, hι᥉ ρᥱr᥉᥆ᥒᥲᥣιty ᥕᥲ᥉ ᥣιkᥱ thᥱ ᥕιᥒd." ゜ 𓏼ഒ·˚ 。
 
  
 <p align="center"><img src="https://komarev.com/ghpvc/?username=shiqingxuanbear&label=⏾⋆.˚wind%20currents%20&color=FFE0D9&style=flat" alt="shiqingxuanbear" /> 
