@@ -10,14 +10,15 @@
 
 
 
-
-
 <p align="center"><a href="https://shiqingxuanbear.atabook.org"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/0877042c006de09344340a919ba9b12417c4990b/Untitled454_20261227224826.png" alt="ata" width="190"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://sundayshalo.straw.page"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/23452109b768a1be570b8cfedda8b071b22b9cc7/Untitled454_20261227225046.png" alt="strawpage" width="195"></a>
 
   <img align="right" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/3cfd957d4110df7350afd354d34eafa2e52660a6/Untitled454_20261227234832.png" width="415">
 
 <img align="center" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/544d722377c5605d6048fe009e501da4ce31395e/Untitled455_20261227235341.png" width="230">
+
+⠀⠀⠀⠀⠀ᨳ(♡ˊ͈ ꒳ ˋ͈)⠀⠀ι ᥣ᥆᥎ᥱ ᥙ gᥙy᥉   ⠀༷⠀⠀⠀⠀⠀⠀⠀  
+⠀⠀⠀⠀⠀‧˚   , 𓈒ׂ♡゚ـــــــــﮩ٨ـ
 
 
 <p align="center">
