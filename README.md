@@ -19,6 +19,7 @@
 
 ⠀⠀⠀⠀⠀ᨳ(♡ˊ͈ ꒳ ˋ͈)⠀⠀thᥱ ᥴ᥆᥆ᥣᥱ᥉t ᥱ᥎ᥱr !   ⠀༷⠀⠀⠀𓈒ׂ♡゚ﮩ٨⠀⠀  
 ⠀‧˚  [@ᥱtᥱrᥒιty](https://github.com/eternaliity)  ,  [@᥉᥆ᥒι](https://github.com/soniify)  ,  [@꧑ᥱι](https://github.com/FoxiansTale)  ,  [@᥊yᥣ](https://github.com/xooshi)  ,  [@jιᥲ᥆](https://github.com/Jiaoshi0)  ,  [@kᥱ᥎](https://github.com/cozywarmth)  ,  [@᥉ᥙrιᥒ](https://github.com/thousandsunset)   ݁♬.˚𝄞
+⠀⠀⠀⠀⠀
 
    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𓂃     𝄞     𝜗(๑ᵔ⤙ᵔ๑) 𓏼     ᥉tᥙff t᥆ kᥒ᥆ᥕ ⠀˚
   
