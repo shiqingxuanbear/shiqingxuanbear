@@ -6,13 +6,13 @@
 ᣟ 𓐇    ݂   𓈒 ✿ຼ 。 "꧑ᥙᥴh fιttιᥒg f᥆r hι᥉ tιtᥣᥱ, hι᥉ ρᥱr᥉᥆ᥒᥲᥣιty ᥕᥲ᥉ ᥣιkᥱ thᥱ ᥕιᥒd." ゜ 𓏼ഒ·˚ 。
 
  
-<p align="center"><img src="https://komarev.com/ghpvc/?username=shiqingxuanbear&label=⏾⋆.˚wind%20currents%20&color=ABCAD3&style=flat" alt="shiqingxuanbear" /> 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=shiqingxuanbear&label=⏾⋆.˚wind%20currents%20&color=FFE0D9&style=flat" alt="shiqingxuanbear" /> 
 
 
 
 
 
 <p align="center"><a href="https://shiqingxuanbear.atabook.org"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/0877042c006de09344340a919ba9b12417c4990b/Untitled454_20261227224826.png" alt="ata" width="230"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://sundayshalo.straw.page"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/dc61f01422e3743e348b43845bc10815c6d807f3/Untitled432_20260929222447.png" alt="strawpage" width="150"></a>
+  <a href="https://sundayshalo.straw.page"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/23452109b768a1be570b8cfedda8b071b22b9cc7/Untitled454_20261227225046.png" alt="strawpage" width="201"></a>
 
 
