@@ -17,6 +17,9 @@
 
   <img align="right" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/3cfd957d4110df7350afd354d34eafa2e52660a6/Untitled454_20261227234832.png" width="415">
 
+<img align="center" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/544d722377c5605d6048fe009e501da4ce31395e/Untitled455_20261227235341.png" width="230">
+
+
 <p align="center">
   <img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/7ce86be3553f3aed8cd3ad83645f2bc93cbc72cd/Untitled455_20261227225108.png" alt="image alt" width="1000" />
 
