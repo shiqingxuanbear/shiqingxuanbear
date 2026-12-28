@@ -18,7 +18,7 @@
 <img align="center" src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/544d722377c5605d6048fe009e501da4ce31395e/Untitled455_20261227235341.png" width="230">
 
 ⠀⠀⠀⠀⠀ᨳ(♡ˊ͈ ꒳ ˋ͈)⠀⠀thᥱ ᥴ᥆᥆ᥣᥱ᥉t ᥱ᥎ᥱr !   ⠀༷⠀⠀⠀𓈒ׂ♡゚ﮩ٨⠀⠀  
-⠀⠀⠀⠀⠀‧˚   [@ᥱtᥱrᥒιty](https://github.com/eternaliity)  ,  [@᥉᥆ᥒι](https://github.com/soniify)  ,  [@꧑ᥱι](https://github.com/FoxiansTale)  ,  [@᥊yᥣ](https://github.com/xooshi)  ,  [@jιᥲ᥆](https://github.com/Jiaoshi0)  ,  [@kᥱ᥎](https://github.com/cozywarmth)   ݁♬.˚𝄞
+⠀⠀⠀⠀⠀‧˚   [@ᥱtᥱrᥒιty](https://github.com/eternaliity)  ,  [@᥉᥆ᥒι](https://github.com/soniify)  ,  [@꧑ᥱι](https://github.com/FoxiansTale)  ,  [@᥊yᥣ](https://github.com/xooshi)  ,  [@jιᥲ᥆](https://github.com/Jiaoshi0)  ,  [@kᥱ᥎](https://github.com/cozywarmth)  ,  [@᥉ᥙrιᥒ](https://github.com/thousandsunset)   ݁♬.˚𝄞
 
 
 <p align="center">
