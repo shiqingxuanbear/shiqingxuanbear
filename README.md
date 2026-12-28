@@ -12,7 +12,7 @@
 
 
 
-<p align="center"><a href="https://shiqingxuanbear.atabook.org"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/2a8c5ed77c3397a06b779f9eb985623f2e16454c/Untitled432_20260929222431.png" alt="ata" width="170"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<p align="center"><a href="https://shiqingxuanbear.atabook.org"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/0877042c006de09344340a919ba9b12417c4990b/Untitled454_20261227224826.png" alt="ata" width="230"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://sundayshalo.straw.page"><img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/dc61f01422e3743e348b43845bc10815c6d807f3/Untitled432_20260929222447.png" alt="strawpage" width="150"></a>
 
 
