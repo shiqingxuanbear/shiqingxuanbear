@@ -20,6 +20,9 @@
 ⠀⠀⠀⠀⠀ᨳ(♡ˊ͈ ꒳ ˋ͈)⠀⠀thᥱ ᥴ᥆᥆ᥣᥱ᥉t ᥱ᥎ᥱr !   ⠀༷⠀⠀⠀𓈒ׂ♡゚ﮩ٨⠀⠀  
 ⠀‧˚  [@ᥱtᥱrᥒιty](https://github.com/eternaliity)  ,  [@᥉᥆ᥒι](https://github.com/soniify)  ,  [@꧑ᥱι](https://github.com/FoxiansTale)  ,  [@᥊yᥣ](https://github.com/xooshi)  ,  [@jιᥲ᥆](https://github.com/Jiaoshi0)  ,  [@kᥱ᥎](https://github.com/cozywarmth)  ,  [@᥉ᥙrιᥒ](https://github.com/thousandsunset)   ݁♬.˚𝄞
 
+   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𓂃     𝄞     𝜗(๑ᵔ⤙ᵔ๑) 𓏼     ᥉tᥙff t᥆ kᥒ᥆ᥕ ⠀˚
+  
+ᥴ+h ᥱᥒᥴ.ᐟ  ι d᥆ᥒt tᥲᥣk thᥲt ꧑ᥙᥴh ᥲᥒd ꧑᥆᥉tᥣy ρrᥱfᥱr t᥆ ᥉ιt ᥕιth frιᥱᥒd᥉ qᥙιᥱtᥣy ᥆r ᥕhι᥉ρᥱr , ι hᥲ᥎ᥱ 3 ᥉tyᥣᥱ᥉ ᥉᥆b᥉ , ρᥣ᥉ d᥆ᥒt ᥴ᥆ρy ᥆r ᥴ᥆᥎ᥱr ᥙᥒᥣᥱ᥉᥉ ᥕᥱ'rᥱ frιᥱᥒd᥉ (｡ᵕ ◞‸◟)
 
 <p align="center">
   <img src="https://github.com/shiqingxuanbear/shiqingxuanbear/blob/7ce86be3553f3aed8cd3ad83645f2bc93cbc72cd/Untitled455_20261227225108.png" alt="image alt" width="1000" />
